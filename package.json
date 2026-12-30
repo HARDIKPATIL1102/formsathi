@@ -1,0 +1,1 @@
+{"dependencies":{"next":"14.2.18","react":"18.3.1","react-dom":"18.3.1"},"description":"FormSathi helps Maharashtra students find MahaDBT scholarships they may qualify for, with document checklists and honest deadline guidance.","name":"formsathi","private":true,"scripts":{"build":"next build","dev":"next dev","lint":"next lint","start":"next start"},"version":"0.1.0"}
