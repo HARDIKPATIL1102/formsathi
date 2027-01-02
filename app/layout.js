@@ -16,9 +16,10 @@ export default function RootLayout({ children }) {
               FormSathi
             </a>
             <nav className="site-nav" aria-label="Main">
-              <a href="#how-it-works">How it works</a>
-              <a href="#categories">Categories</a>
-              <a href="#honesty">Our honesty rules</a>
+              <a href="/checker">Eligibility checker</a>
+              <a href="/#how-it-works">How it works</a>
+              <a href="/#categories">Categories</a>
+              <a href="/#honesty">Our honesty rules</a>
               <a
                 href="https://mahadbt2.maharashtra.gov.in"
                 target="_blank"
