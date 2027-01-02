@@ -1,5 +1,3 @@
-const LIVE_URL =
-  "https://muse.ai/s/formsathi-xoy75vhpxaixyc/hrCGi7kwaxGihgNwveWpxj8IZ0toQn1jO7jzUkbxI0I";
 
 const categories = [
   "SC",
@@ -46,8 +44,8 @@ export default function HomePage() {
             so you know these things before you submit, not after.
           </p>
           <div className="hero-actions">
-            <a className="btn" href={LIVE_URL} target="_blank" rel="noopener noreferrer">
-              Try the live eligibility checker
+            <a className="btn" href="/checker">
+              Try the eligibility checker
             </a>
             <a className="btn btn-ghost" href="#how-it-works">
               How it works

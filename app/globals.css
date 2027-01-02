@@ -242,3 +242,39 @@ h1 {
 a {
   color: var(--accent-dark);
 }
+
+/* Eligibility checker */
+.page-title { max-width: none; }
+.muted { color: var(--muted); }
+.small { font-size: 0.9rem; }
+.wizard { max-width: 760px; margin-top: 2rem; }
+.progress { height: 0.5rem; border-radius: 999px; background: var(--surface-alt); overflow: hidden; }
+.progress > div { height: 100%; background: var(--accent); transition: width 0.25s ease; }
+.step-dots { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; padding: 0; list-style: none; }
+.step-dots button { padding: 0.4rem 0.8rem; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--muted); font: inherit; font-weight: 600; cursor: pointer; }
+.step-dots button[aria-current="step"] { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+.step-dots button:disabled { opacity: 0.45; cursor: default; }
+.field { margin-bottom: 1.25rem; }
+.field > label, .field legend { display: block; margin-bottom: 0.35rem; font-weight: 700; }
+.field .hint { margin: 0 0 0.5rem; color: var(--muted); font-size: 0.92rem; }
+.field select, .field input[type="number"] { width: 100%; padding: 0.75rem 0.9rem; border: 1px solid var(--border); border-radius: 0.75rem; background: var(--surface); color: var(--ink); font: inherit; }
+.field select:focus, .field input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.radio-field { border: 0; padding: 0; margin-inline: 0; }
+.radio-row { display: flex; flex-wrap: wrap; gap: 0.6rem 1.25rem; }
+.radio-row label { font-weight: 600; cursor: pointer; }
+.wiz-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.75rem; }
+.wiz-nav .btn { font: inherit; cursor: pointer; }
+.wiz-nav .btn:disabled { opacity: 0.45; cursor: default; transform: none; }
+.error { margin-bottom: 1.25rem; padding: 0.9rem 1.1rem; border: 1px solid #e3b3b3; border-radius: 0.75rem; background: #fdf1f1; color: #7a2222; font-weight: 600; }
+.banner { margin: 1.5rem 0; padding: 1rem 1.2rem; border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 0.75rem; background: var(--surface-alt); }
+.example-card { margin-top: 1.5rem; }
+.results { margin-top: 2rem; }
+.results h2 { margin-top: 2.5rem; letter-spacing: -0.02em; }
+.status { display: inline-block; padding: 0.2rem 0.7rem; border-radius: 999px; font-size: 0.82rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; }
+.status.likely { background: #dff2e9; color: var(--accent-dark); }
+.status.confirm { background: #fdf0d5; color: #7a5a12; }
+.result-card ul { margin: 0.75rem 0; padding-left: 1.2rem; color: var(--muted); }
+.result-card .confirm-list { color: #7a5a12; }
+.result-card details { margin-top: 0.75rem; }
+.result-card summary { font-weight: 700; cursor: pointer; }
+button.chip { font: inherit; cursor: pointer; }
